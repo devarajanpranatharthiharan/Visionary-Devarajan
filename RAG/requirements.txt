@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-core
+langchain-classic
+faiss-cpu
+sentence-transformers
+pandas
+openpyxl
+pypdf
+docx2txt
